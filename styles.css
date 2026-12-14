@@ -4,7 +4,7 @@ body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; 
 header, main, footer { max-width: 880px; margin: 0 auto; padding: 20px; }
 h1 { margin: 8px 0; font-size: 2rem; }
 .tagline { color: var(--muted); line-height: 1.55; }
-.tab { border:1px solid var(--line); background:var(--card); padding:9px 16px; border-radius:999px; cursor:pointer; font-size:.95rem; margin-right:8px; }
+.tab { border:1px solid var(--line); background:var(--card); color:var(--ink); padding:9px 16px; border-radius:999px; cursor:pointer; font-size:.95rem; margin-right:8px; }
 .tab.active { background:var(--accent); color:#fff; border-color:var(--accent); }
 .question, .diagnosis { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; margin:14px 0; }
 .question h3 { margin:0 0 4px; font-size:1.05rem; }
