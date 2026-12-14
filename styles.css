@@ -1,0 +1,38 @@
+:root { --ink:#1c2430; --muted:#5b6b7f; --accent:#2563eb; --card:#fff; --bg:#f4f6fa; --line:#d9e1ec; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
+header, main, footer { max-width: 880px; margin: 0 auto; padding: 20px; }
+h1 { margin: 8px 0; font-size: 2rem; }
+.tagline { color: var(--muted); line-height: 1.55; }
+.tab { border:1px solid var(--line); background:var(--card); padding:9px 16px; border-radius:999px; cursor:pointer; font-size:.95rem; margin-right:8px; }
+.tab.active { background:var(--accent); color:#fff; border-color:var(--accent); }
+.question, .diagnosis { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; margin:14px 0; }
+.question h3 { margin:0 0 4px; font-size:1.05rem; }
+.concept { color:var(--accent); font-size:.8rem; font-weight:700; text-transform:uppercase; letter-spacing:.06em; }
+.options { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0; }
+.options label { border:1px solid var(--line); border-radius:10px; padding:9px 14px; cursor:pointer; }
+.options input { margin-right:6px; }
+.confidence { color:var(--muted); font-size:.9rem; }
+.actions { margin:18px 0; display:flex; gap:10px; flex-wrap:wrap; }
+button { background:var(--accent); color:#fff; border:0; border-radius:10px; padding:11px 20px; font-size:1rem; cursor:pointer; }
+button.secondary { background:var(--card); color:var(--ink); border:1px solid var(--line); }
+.score { font-size:1.15rem; font-weight:700; }
+.badge { display:inline-block; font-size:.75rem; font-weight:700; padding:2px 9px; border-radius:999px; background:#fef3c7; color:#92400e; margin-left:8px; }
+.diagnosis h3 { margin:4px 0; }
+.diagnosis p { line-height:1.55; }
+.fix { background:#eef4ff; border-radius:10px; padding:10px 14px; }
+.practice { border-top:1px dashed var(--line); margin-top:14px; padding-top:12px; }
+.practice .options label.correct { border-color:#16a34a; background:#f0fdf4; }
+.practice .options label.wrong { border-color:#dc2626; background:#fef2f2; }
+.feedback { font-weight:600; }
+.sample-banner { background:#fff7ed; border:1px solid #fed7aa; color:#9a3412; border-radius:10px; padding:12px 16px; line-height:1.5; }
+table { width:100%; border-collapse:collapse; background:var(--card); border-radius:14px; overflow:hidden; }
+th, td { padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); }
+th { background:#eef2f7; font-size:.85rem; }
+td.heat-high { background:#fecaca; font-weight:700; }
+td.heat-medium { background:#fde68a; }
+td.heat-low { background:#fef9c3; }
+td.heat-none { background:#f0fdf4; }
+.reteach { background:#eef4ff; border-radius:10px; padding:12px 16px; line-height:1.55; }
+footer { color:var(--muted); font-size:.9rem; line-height:1.5; }
+@media (max-width:560px){ h1{font-size:1.5rem} th,td{padding:8px} }
